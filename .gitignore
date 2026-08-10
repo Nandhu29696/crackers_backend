@@ -16,8 +16,7 @@ server.zip
 # Server (Express API)
 server
 server/node_modules
-server/data/db.json
-server/.env
+server/data/db.json 
 package-lock.json
 # Editor directories and files
 .vscode/*
