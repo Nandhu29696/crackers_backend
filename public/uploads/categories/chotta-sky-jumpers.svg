@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="g-chotta-sky-jumpers" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g-chotta-sky-jumpers)" />
+  <text x="200" y="150" font-size="90" text-anchor="middle" dominant-baseline="middle">🤸</text>
+  <rect x="0" y="248" width="400" height="52" fill="rgba(0,0,0,0.35)" />
+  <text x="200" y="277" font-size="20" font-family="Arial, sans-serif" font-weight="700" fill="white" text-anchor="middle">Chotta Sky Jumpers</text>
+</svg>
